@@ -1,0 +1,29 @@
+# Visual Analysis of Iris and Loan Datasets
+
+# Purpose
+This project uses Matplotlib to visualize two datasets:
+- **Iris dataset**: To explore how physical traits distinguish iris species.
+- **Loan dataset**: To uncover patterns in loan approval and applicant characteristics.
+
+# Class Design
+
+# IrisVisualizer
+- **Attributes**:
+  - `data`: Iris dataset as a Pandas DataFrame
+- **Methods**:
+  - `plot_sepal()`: Sepal scatter plot
+  - `plot_petal()`: Petal scatter plot
+  - `plot_pairwise()`: Manual pairwise plots using subplots
+
+# LoanVisualizer
+- **Attributes**:
+  - `data`: Loan dataset as a Pandas DataFrame
+- **Methods**:
+  - `plot_status_counts()`: Bar chart of loan status
+  - `plot_income_box()`: Box plot of income by status
+  - `plot_loan_histogram()`: Histogram of loan amounts
+
+# Limitations
+- Assumes clean data with standard column names.
+- Missing values are dropped without imputation.
+- Visualizations are static and built only with Matplotlib.
